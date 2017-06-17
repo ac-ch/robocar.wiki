@@ -12,7 +12,7 @@ Robocar a python program to control a RC car with OpenCV on Raspberry Pi
 
 `sudo apt-get install python-smbus`
 
-The following Python packages are used: PiCamera, numpy, imutils, cv2, smbus. In case they are missed, you can install them with pip, e.g.
+The following Python packages are used: PiCamera, numpy, imutils, cv2, smbus, flask. In case they are missed, you can install them with pip, e.g.
 
 `pip install imutils`
 
